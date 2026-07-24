@@ -7,7 +7,7 @@ The **Netflix Data Analysis Dashboard** is an interactive business intelligence 
 
 Designed with a clean Netflix-inspired theme, the dashboard helps uncover key patterns in Netflix's catalog and demonstrates how data visualization can support data-driven decision-making.
 
----
+
 
 ## 2. Project Objective
 
@@ -20,7 +20,7 @@ The primary objective of this project is to analyze Netflix's content library an
 - Monitor important KPIs using dynamic visualizations.
 - Enable easy exploration through interactive filters and slicers.
 
----
+
 
 ## 3. Tech Stack
 
@@ -32,7 +32,7 @@ The dashboard was developed using the following tools and technologies:
 - **🔗 Data Modeling** – Building relationships between tables for efficient analysis.
 - **📄 CSV Dataset** – Netflix Titles dataset used as the primary data source.
 
----
+
 
 ## 4. Data Source
 
@@ -53,7 +53,7 @@ The dataset contains detailed information about Netflix's movies and TV shows, i
 
 The raw dataset was cleaned, transformed, and prepared using **Power Query** before building the dashboard.
 
----
+
 
 ## 5. Business Problem
 
@@ -61,7 +61,6 @@ Netflix hosts thousands of movies and TV shows across multiple genres and countr
 
 This dashboard addresses that challenge by converting complex datasets into clear, interactive visualizations, enabling users to identify trends, compare content categories, and gain valuable business insights quickly.
 
----
 
 ## 6. Dashboard Features
 
@@ -90,7 +89,7 @@ This dashboard addresses that challenge by converting complex datasets into clea
 - KPI Cards
 - Netflix-inspired Dark Theme Dashboard
 
----
+
 
 ## 7. Key Insights
 
@@ -102,29 +101,21 @@ The dashboard reveals several important insights from Netflix's content library:
 - Content is available across multiple countries, with significant representation from **North America**, **Europe**, and **Asia**.
 - Interactive filters allow users to explore trends based on year, genre, and content type for deeper analysis.
 
----
+
 
 ## 8. Dashboard Preview
 
-> *(Add your dashboard screenshot here)*
-
-```
-Dashboard Screenshot.png
-```
-
----
+show what the Dashboard looks like.
+Example:https://github.com/Lokeswari-Muvvala/Netflix-Sales-Trend-Visualization/blob/main/Dashboard_Screenshot.png
 
 ## 9. Project Files
 
-```
 📁 Netflix-Data-Analysis/
 │── 📄 Netflix Data Analysis.pbix
 │── 📄 Netflix Dataset.csv
 │── 🖼️ Dashboard Screenshot.png
 │── 📄 README.md
 ```
-
----
 
 ## 10. Future Enhancements
 
@@ -137,15 +128,10 @@ Future improvements planned for this project include:
 - Publish the dashboard to **Power BI Service** for online accessibility.
 - Automate data refresh for real-time reporting.
 
----
 
 ## 📌 Conclusion
 
 This project demonstrates how **Power BI** can transform raw entertainment data into interactive business intelligence dashboards. By combining **Power Query**, **Data Modeling**, **DAX**, and compelling visualizations, the dashboard provides valuable insights into Netflix's content distribution, genre trends, release patterns, and global availability, making data exploration simple, interactive, and informative.
 
----
-## 📌 Screenshots / Demo
-show what the Dashboard looks like.
-Example:
 
 ### ⭐ If you found this project useful, consider giving it a star on GitHub!
