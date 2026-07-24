@@ -109,8 +109,9 @@ Link:https://github.com/Lokeswari-Muvvala/Netflix-Sales-Trend-Visualization/blob
 ## 9. Project Files
 ```text
 📁 Netflix-Sales-Trend-Visualization/
-│── 📄 Netflix Data Analysis.pbix
-│── 📄 Netflix Dataset.csv
+│── 📄 Netflix Sales Trend Visualization.pbix
+│── 📄 Netflix Data.xlsx
+│── 📄 Time Intelligence Sample Data.xlsx
 │── 🖼️ Dashboard_Screenshot.png
 │── 📄 README.md
 ```
